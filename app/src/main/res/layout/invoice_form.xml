@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/invoice_container"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/white"
+    android:padding="20dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Invoice"
+        android:textColor="@color/blue"
+        android:textSize="35sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/tanggal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Tanggal: 23/02/2026"
+        android:textColor="@color/black"
+        android:layout_marginTop="5dp"/>
+
+    <TableLayout
+        android:id="@+id/table_invoice"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="20dp"
+        android:stretchColumns="0"> <TableRow android:background="@color/blue" android:padding="8dp">
+        <TextView android:text="Produk" android:textColor="@color/white" android:textStyle="bold"/>
+        <TextView android:text="Harga" android:textColor="@color/white" android:paddingLeft="10dp"/>
+        <TextView android:text="Qty" android:textColor="@color/white" android:paddingLeft="10dp"/>
+        <TextView android:text="Total" android:textColor="@color/white" android:paddingLeft="10dp"/>
+    </TableRow>
+    </TableLayout>
+
+    <TextView
+        android:id="@+id/tv_grand_total"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Grand Total: Rp 0"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:gravity="center_horizontal"
+        android:padding="10dp"/>
+
+    <Button
+        android:id="@+id/btn_save"
+        android:layout_width="200dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:text="Save"
+        android:textColor="@color/white"
+        android:backgroundTint="@color/blue"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+        <Button android:id="@+id/btn_share" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Share" android:textSize="10sp"/>
+        <Button android:id="@+id/btn_selesai" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Selesai" android:textSize="10sp"/>
+    </LinearLayout>
+</LinearLayout>
